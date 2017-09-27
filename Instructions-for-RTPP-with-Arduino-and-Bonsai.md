@@ -1,4 +1,4 @@
-The CPP experimental setup requires the use of Bonsai, a programming language with an intuitive interface, designed for data acquisition from multiple devices. In the CPP configuration presented below, Bonsai receives video streams from a video camera and controls optogenetic stimulation timing through an Arduino Uno (AU1). A secondary Arduino Uno (AU2) controls pulse parameters.
+_The CPP experimental setup requires the use of Bonsai, a programming language with an intuitive interface, designed for data acquisition from multiple devices. In the CPP configuration presented below, Bonsai receives video streams from a video camera and controls optogenetic stimulation timing through an Arduino Uno (AU1). A secondary Arduino Uno (AU2) controls pulse parameters._
 
 1. Connect devices
 	Plug in a USB camera (e.g., webcam), AU1 and AU2.
