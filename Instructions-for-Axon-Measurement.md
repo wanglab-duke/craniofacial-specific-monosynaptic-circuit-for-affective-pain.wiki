@@ -1,11 +1,11 @@
-_Note:
-1. Resolution of images must be the same._
-2. All operations can be done in the same folder (each code generates processed files with different names)._
+_# Note:_
+_# 1. Resolution of images must be the same.__
+_# 2. All operations can be done in the same folder (each code generates processed files with different names)._
 
 1. Color_normalization.m
 	Normalizes images
 Prepare an image where the background signal is removed (on Photoshop, ImageJ, etc…) as a reference. 
-	ref = imread('reference image here.jpg');
+	`ref = imread('reference image here.jpg');`
 	Run with folder containing all ‘###.jpg’.
 	You may need to delete the normalized image generated from the reference image.
 The output is ‘normalized_###.jpg’
