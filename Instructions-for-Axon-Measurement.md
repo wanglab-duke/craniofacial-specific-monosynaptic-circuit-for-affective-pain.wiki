@@ -1,6 +1,6 @@
-Note:
-1. Resolution of images must be the same
-2. All operations can be done in the same folder (each code generates processed files with different names)
+_Note:_
+_1. Resolution of images must be the same_
+_2. All operations can be done in the same folder (each code generates processed files with different names)_
 
 1. Color_normalization.m
 	Normalizes images
